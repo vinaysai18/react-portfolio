@@ -16,13 +16,13 @@ export default function Contact(){
             <a href="mailto:gandhamvinaysai@gmail.com">
                 <img src={gmailicon} alt="gmail"/>
             </a>
-            <a href="https://www.linkedin.com/in/vinay-sai-gandham-5131142b9/" target="_blank">
+            <a href="https://www.linkedin.com/in/vinay-sai-gandham-5131142b9/" target="_blank" rel="noopener noreferrer">
                 <img src={linkedInlogo} alt="linkedIn"/>
             </a>
-            <a href="https://github.com/vinaysai18" target="_blank">
+            <a href="https://github.com/vinaysai18" target="_blank" rel="noopener noreferrer">
                 <img src={githublogo} alt="github"/>
             </a>
-            <a href="https://www.instagram.com/vinay.sai.18/" target="_blank">
+            <a href="https://www.instagram.com/vinay.sai.18/" target="_blank" rel="noopener noreferrer">
                 <img src={instalogo} alt="instagram"/>
             </a>
         </div>

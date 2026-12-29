@@ -5,15 +5,17 @@ export default function ProjectCard({
     link,
     alt
 }) {
+    const logo = <img src={image} alt={alt} className="project-logo" />;
+
     return (
         <div className="project-card">
-            <a href={link} target="_blank" rel="noopener noreferrer">
-                <img
-                    src={image}
-                    alt={alt}
-                    className="project-logo"
-                />
-            </a>
+            {link ? (
+                <a href={link} target="_blank" rel="noopener noreferrer">
+                    {logo}
+                </a>
+            ) : (
+                logo
+            )}
             <h3>{title}</h3>
             <p>{description}</p>
         </div>

@@ -1,6 +1,6 @@
 import ProjectCard from "./ProjectCard";
 import Gradgateway from "../images/Grad-gateway.png";
-import chefclaudeicon from "../images/chef-claude-icon.png";
+import herbhavenicon from "../images/herbhaven-icon.png";
 
 export default function Projects() {
 
@@ -14,12 +14,12 @@ export default function Projects() {
             alt: "GradGateway Placement Portal"
         },
         {
-            title: "Chef Claude",
+            title: "HerbHaven",
             description:
-                "An AI-powered recipe assistant built with React that generates personalized recipe suggestions from available ingredients.",
-            image: chefclaudeicon,
-            link: "https://chef-claude-project-oj9v.vercel.app",
-            alt: "Chef Claude Logo"
+                "A MERN stack web application for browsing and managing herbal products, with RESTful APIs built in Node.js and Express.js, MongoDB schemas for product and user data, and a responsive React.js interface.",
+            image: herbhavenicon,
+            link: "https://herbhaven-1.onrender.com/",
+            alt: "HerbHaven logo"
         }
     ];
 
